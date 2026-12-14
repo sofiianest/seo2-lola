@@ -1,0 +1,17 @@
+name,block,construct,text,scale,reverse,source
+consent,consent,consent,"I take part voluntarily, my answers are anonymous, and they are used for teaching in this course.",acknowledge,no,own
+trade,background,user group,"Which kind of equipment do you rent or lend most often?",trade,no,own
+rent_freq,background,usage,"How often do you rent equipment (photo, video, sound or lighting) from others?",freq,no,own
+first_source,search,search channel,"When you need to rent equipment in Vienna, where do you look first?",first_source,no,own
+ai_search_freq,search,usage,"How often do you use an AI assistant such as ChatGPT or Perplexity to find products or services?",freq,no,own
+ai_overview_read,search,position and attention,"When Google shows an AI summary at the top, I usually do not scroll further down.",likert7,no,"adapted from Ursu (2018), Marketing Science 37(4)"
+trust_ai_answer,attitudes,trust in algorithmic advice,"I would trust a rental recommendation from an AI assistant as much as one from a colleague.",likert7,no,"adapted from Castelo, Bos & Lehmann (2019), JMR 56(5)"
+verify_ai,attitudes,trust in algorithmic advice,"I check the provider an AI assistant recommends before I rent from it.",likert7,yes,"adapted from Castelo, Bos & Lehmann (2019), JMR 56(5)"
+unique_neglect,attitudes,uniqueness neglect,"An AI assistant would not understand what my specific job needs.",likert7,yes,"adapted from Longoni, Bonezzi & Morewedge (2019), JCR 46(4)"
+delegate,attitudes,delegation,"I would let an AI agent choose and book rental equipment for me.",likert7,no,"adapted from Puntoni, Reczek, Giesler & Botti (2021), JM 85(1)"
+p2p_trust,attitudes,sharing participation,"I feel comfortable renting equipment from a private person rather than a rental shop.",likert7,no,"adapted from Lamberton & Rose (2012), JM 76(4)"
+aware_unaided,awareness,brand awareness (unaided),"Which platforms or shops for renting equipment in Vienna can you name? (open answer, asked before LOLA is mentioned)",text,no,"Keller (1993), JM 57(1)"
+aware_aided,awareness,brand awareness (aided),"Have you heard of LOLA (lola.market), an app for renting equipment within your community?",yesno,no,"Keller (1993), JM 57(1)"
+intention,attitudes,use intention,"I would try a community rental app for my next rental in Vienna.",likert7,no,own
+age,background,demographics,"Your age group",age,no,own
+gender,background,demographics,"Your gender",gender,no,own

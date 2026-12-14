@@ -1,0 +1,8 @@
+# LOG.md — one line per run
+# date · who/agent · what was done · which check passed
+2026-12-09 · Claude · drafted PROJECT.md, codebook.csv, queries.csv (60 drafts), q2_tasks.csv template · team to review every query before run 1
+2026-12-14 · Claude · reviewed 60 queries (queries_review.csv), updated 21 in queries.csv (7 wording fixes, 14 replacements); old version in queries_v0_draft.csv · 0 queries name LOLA, 60/60 unique, 15 per trade, 40 de / 20 en
+2026-12-14 · Claude (Chrome, read only, logged out) · filled q2_tasks.csv with 4 tasks built on public LOLA rental listings (URLs + check date); searches in q2_listing_check.csv; old template in q2_tasks_v0_template.csv · 4/4 listing URLs opened and show 'Rental' + price; 0 full-frame camera or lighting listings found; availability not public on any listing
+2026-12-14 · Claude · 16 Dec deck (web + pptx): Q2 slide now states 4 real-listing tasks and that LOLA has no pro gear listings; Q2 question says 'gear request near Vienna' · only Q2 text changed, slide count unchanged
+2026-12-14 · Claude · SIMULATED pilot (run 0): 8 queries (Q01 Q06 Q22 Q27 Q37 Q44 Q46 Q60; 4 trades, 5 intents, 5 de / 3 en) × 4 engines coded with codebook.csv into analysis/pilot_run0.csv (script analysis/simulate_pilot_run0.py, seed 20261216); no real searches run, since Google, ChatGPT and Perplexity terms bar automated access · 32/32 rows marked SIMULATED, provider names are placeholders, table on 16 Dec slide 6 labelled simulated
+2026-12-14 · Claude · uploaded seo2-evidence/ to github.com/sofiianest/seo2-lola (+ CLAUDE.md copy of PROJECT.md, README) · file list matches project folder, no secrets or private names found
