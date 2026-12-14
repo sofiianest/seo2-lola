@@ -8,3 +8,4 @@
 2026-12-14 · Claude · uploaded seo2-evidence/ to github.com/sofiianest/seo2-lola (+ CLAUDE.md copy of PROJECT.md, README) · file list matches project folder, no secrets or private names found; pushed, PR #1 to main
 2026-12-14 · Claude · wrote agent_brief.md (Q2 brief: 2 agents, 4 exact prompts = q2_tasks.csv, stop rules, record sheet coding/q2_runs.csv) and put repo link + brief on 16 Dec deck · 4/4 prompts match q2_tasks.csv word for word; 0 prompts name LOLA
 2026-12-14 · Claude · built Kobo form survey/seo2_rental_search.xlsx (script survey/build_kobo_form.py, rdmai_survey R/01 conventions) · pyxform 5.0 + ODK Validate pass; 16/16 items in form; aware_unaided before aware_aided; only aware_aided names LOLA
+2026-12-14 · Sophie (Kobo, by hand) + Claude · survey deployed on eu.kobotoolbox.org, link https://ee-eu.kobotoolbox.org/x/KeCBti0d added to survey slide (web deck + pptx slide 6) · link opens on ee-eu.kobotoolbox.org; slide count unchanged (10)
