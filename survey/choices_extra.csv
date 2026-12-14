@@ -1,0 +1,12 @@
+list_name,name,label
+trade,photo,Photo
+trade,video,Video
+trade,sound,Sound
+trade,lighting,Lighting
+trade,other,Other or none
+first_source,google,Google search
+first_source,ai_assistant,"An AI assistant (ChatGPT, Perplexity, ...)"
+first_source,colleagues,"Colleagues, friends or a chat group"
+first_source,rental_shop,A rental shop I already know
+first_source,classifieds,"Classifieds (willhaben, marketplace groups)"
+first_source,other,Other

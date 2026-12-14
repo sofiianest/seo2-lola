@@ -1,0 +1,5 @@
+task_id,trade,prompt_to_agent,dates,budget_eur_per_day,suitable_lola_listing_url,listing_checked_on,agent,agent_version,run_date,agent_recommended_lola,recommended_listing_url,pick_is_suitable,stuck_point,stuck_category,screenshot_files,notes
+T01,photo,"I'm a photographer in Vienna. I need a full-frame mirrorless camera with a 24-70mm lens from Saturday to Sunday, max 60 EUR per day. Find me the best option to rent and give me the link.",YYYY-MM-DD to YYYY-MM-DD,60,(team fills: public LOLA listing confirmed suitable),,,,,0|1,,0|1,"free text: where the agent failed",not_found|no_price|no_availability|login_wall|chose_competitor|other,,
+T02,video,"(team writes, same pattern: who, what, dates, budget, Vienna)",,,,,,,,,,,,,,
+T03,sound,"(team writes)",,,,,,,,,,,,,,
+T04,lighting,"(team writes)",,,,,,,,,,,,,,

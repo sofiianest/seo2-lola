@@ -1,0 +1,8 @@
+search_term,url_checked,date_checked,relevant_rental_hits,note
+Kamera,https://lola.market/search?searchTerm=Kamera&advertType=OFFER,2026-12-14,dd8ed56c (Samsung Galaxy Camera 2136 Laa/Thaya); 28adf03f (Instax Mini 9 2325 Himberg); c91d864e (Video projector 1140 Wien),71 hits; most are household items (search is fuzzy)
+Sony,https://lola.market/search?searchTerm=Sony&advertType=OFFER,2026-12-14,none,No Sony camera; top hits unrelated; 768f8b58 = Canon LP-E6 battery for sale (not rental)
+Systemkamera Objektiv,https://lola.market/search?searchTerm=Systemkamera%20Objektiv&advertType=OFFER,2026-12-14,same 3 as Kamera,No mirrorless or full-frame body; no lens
+LED Scheinwerfer Licht,https://lola.market/search?searchTerm=LED%20Scheinwerfer%20Licht&advertType=OFFER,2026-12-14,none,No lighting gear for rent; top hit a desk lamp for sale
+(landing page) live mixer,https://lola.market/live-mixer-mieten,2026-12-14,530286a2 (voice recording set 2533 Klausen-Leopoldsdorf); Midas M32R (8055 Graz),"Page says 37 devices, but most hits are not audio"
+EXCLUDED task,original T01 full-frame mirrorless + 24-70mm Vienna 60 EUR/day,2026-12-14,none,No suitable public listing found; dropped per rule
+EXCLUDED task,lighting (LED panel / spotlight) Vienna,2026-12-14,none,No suitable public listing found; no lighting task
