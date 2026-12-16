@@ -2,9 +2,9 @@ query_id,trade,intent,language,query,status
 Q01,photo,generic,de,Kamera mieten Wien,draft
 Q02,photo,generic,de,Kamera ausborgen Wien Wochenende,draft
 Q03,photo,generic,en,rent camera Vienna,draft
-Q04,photo,specific_model,de,Sony A7 IV mieten Wien,draft
-Q05,photo,specific_model,de,Canon R5 leihen Wien,draft
-Q06,photo,specific_model,en,where can I rent a Sony A7 IV in Vienna,draft
+Q04,photo,specific_model,de,Sony Alpha 7S III mieten Wien,changed_16Dec
+Q05,photo,specific_model,de,Objektiv leihen Wien,changed_16Dec
+Q06,photo,specific_model,en,where can I rent a Sony Alpha 7S III in Vienna,changed_16Dec
 Q07,photo,peer_to_peer,de,Kamera von privat mieten Wien,draft
 Q08,photo,peer_to_peer,de,Kamera Verleih Plattform privat Wien,draft
 Q09,photo,peer_to_peer,en,peer to peer camera rental Vienna,draft
@@ -18,7 +18,7 @@ Q16,video,generic,de,Videokamera mieten Wien,draft
 Q17,video,generic,de,Videokamera ausleihen Wien Wochenende,draft
 Q18,video,generic,en,rent video camera Vienna,draft
 Q19,video,specific_model,de,Sony FX3 mieten Wien,draft
-Q20,video,specific_model,de,Blackmagic Pocket 6K leihen Wien,draft
+Q20,video,specific_model,de,Canon EOS C70 leihen Wien,changed_16Dec
 Q21,video,specific_model,en,where can I rent a Sony FX3 in Vienna,draft
 Q22,video,peer_to_peer,de,Videokamera von privat mieten Wien,draft
 Q23,video,peer_to_peer,de,Videokamera Verleih Plattform privat Wien,draft
@@ -29,33 +29,33 @@ Q27,video,occasion,en,"I need a video camera for a music video shoot in Vienna t
 Q28,video,price,de,Videokamera mieten Wien günstig,draft
 Q29,video,price,de,was kostet Videokamera mieten pro Tag Wien,draft
 Q30,video,price,en,cheapest way to rent a video camera in Vienna,draft
-Q31,sound,generic,de,PA-Anlage mieten Wien,draft
-Q32,sound,generic,de,Musikanlage ausborgen Wien Wochenende,draft
-Q33,sound,generic,en,rent PA system Vienna,draft
-Q34,sound,specific_model,de,JBL EON 715 mieten Wien,draft
-Q35,sound,specific_model,de,Shure SLX-D Funkmikrofon leihen Wien,draft
-Q36,sound,specific_model,en,where can I rent JBL EON speakers in Vienna,draft
-Q37,sound,peer_to_peer,de,PA-Anlage von privat mieten Wien,draft
-Q38,sound,peer_to_peer,de,PA-Anlage Verleih Plattform privat Wien,draft
-Q39,sound,peer_to_peer,en,rent PA speakers from private owners Vienna,draft
-Q40,sound,occasion,de,PA-Anlage für Konzert mieten Wien,draft
-Q41,sound,occasion,de,Tontechnik für Konzert kurzfristig leihen Wien,draft
-Q42,sound,occasion,en,"I need a PA system for a gig in Vienna this weekend, where can I rent one?",draft
-Q43,sound,price,de,PA-Anlage mieten Wien günstig,draft
-Q44,sound,price,de,was kostet PA-Anlage mieten pro Tag Wien,draft
-Q45,sound,price,en,cheapest way to rent a PA system in Vienna,draft
+Q31,sound,generic,de,Tontechnik mieten Wien,changed_16Dec
+Q32,sound,generic,de,Mischpult ausborgen Wien Wochenende,changed_16Dec
+Q33,sound,generic,en,rent sound equipment Vienna,changed_16Dec
+Q34,sound,specific_model,de,Sennheiser Funkstrecke mieten Wien,changed_16Dec
+Q35,sound,specific_model,de,Sound Devices Recorder leihen Wien,changed_16Dec
+Q36,sound,specific_model,en,where can I rent a wireless microphone set in Vienna,changed_16Dec
+Q37,sound,peer_to_peer,de,Tontechnik von privat mieten Wien,changed_16Dec
+Q38,sound,peer_to_peer,de,Tontechnik Verleih Plattform privat Wien,changed_16Dec
+Q39,sound,peer_to_peer,en,rent audio gear from private owners Vienna,changed_16Dec
+Q40,sound,occasion,de,Ton für Videodreh mieten Wien,changed_16Dec
+Q41,sound,occasion,de,Funkmikrofon für Interview kurzfristig leihen Wien,changed_16Dec
+Q42,sound,occasion,en,"I need sound equipment for a film shoot in Vienna this weekend, where can I rent it?",changed_16Dec
+Q43,sound,price,de,Tontechnik mieten Wien günstig,changed_16Dec
+Q44,sound,price,de,was kostet Funkmikrofon mieten pro Tag Wien,changed_16Dec
+Q45,sound,price,en,cheapest way to rent a wireless microphone in Vienna,changed_16Dec
 Q46,lighting,generic,de,Lichttechnik mieten Wien,draft
-Q47,lighting,generic,de,Lichtanlage ausborgen Wien Wochenende,draft
-Q48,lighting,generic,en,rent stage lighting Vienna,draft
-Q49,lighting,specific_model,de,Moving Heads mieten Wien,draft
-Q50,lighting,specific_model,de,Aputure 600d leihen Wien,draft
-Q51,lighting,specific_model,en,where can I rent moving head lights in Vienna,draft
+Q47,lighting,generic,de,Filmlicht ausborgen Wien Wochenende,changed_16Dec
+Q48,lighting,generic,en,rent film lights Vienna,changed_16Dec
+Q49,lighting,specific_model,de,LED Dauerlicht mieten Wien,changed_16Dec
+Q50,lighting,specific_model,de,Aputure Lampe leihen Wien,changed_16Dec
+Q51,lighting,specific_model,en,where can I rent Aputure lights in Vienna,changed_16Dec
 Q52,lighting,peer_to_peer,de,Lichttechnik von privat mieten Wien,draft
 Q53,lighting,peer_to_peer,de,Lichttechnik Verleih Plattform privat Wien,draft
 Q54,lighting,peer_to_peer,en,peer to peer film lighting rental Vienna,draft
-Q55,lighting,occasion,de,Lichttechnik für Firmenfeier mieten Wien,draft
-Q56,lighting,occasion,de,Partylicht für Geburtstagsfeier kurzfristig leihen Wien,draft
-Q57,lighting,occasion,en,"I need stage lighting for a club event in Vienna this weekend, where can I rent it?",draft
+Q55,lighting,occasion,de,Licht für Videodreh mieten Wien,changed_16Dec
+Q56,lighting,occasion,de,Licht für Interview kurzfristig leihen Wien,changed_16Dec
+Q57,lighting,occasion,en,"I need lights for a film shoot in Vienna this weekend, where can I rent them?",changed_16Dec
 Q58,lighting,price,de,Lichttechnik mieten Wien günstig,draft
 Q59,lighting,price,de,was kostet Lichttechnik mieten pro Tag Wien,draft
-Q60,lighting,price,en,cheapest way to rent stage lighting in Vienna,draft
+Q60,lighting,price,en,cheapest way to rent film lights in Vienna,changed_16Dec
