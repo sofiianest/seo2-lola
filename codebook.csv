@@ -17,3 +17,5 @@ hand_checked,bool,0|1,Row is in the 20% random hand-check sample,team
 hand_agrees,bool,0|1|NA,Hand code equals LLM pre-code on lola_mentioned and lola_rank,team
 screenshot_file,text,,Path to the saved screenshot of the answer,team
 partner_eqc_named,bool,0|1,"1 if equipment.cafe is named. It supplies most LOLA listings (643 of 811, team check 16 Dec 2026), but a mention of equipment.cafe is NOT a LOLA mention (lola_mentioned stays 0)",LLM pre-code + hand check
+ads_present,bool,0|1|NA,"Google only: did sponsored results (ads, sponsored places) appear on the results page. NA for AI engines",team
+ads_named,list,;-separated,"Google only: advertisers in the sponsored results, in order. Ads are not counted in providers_named or lola_rank (those use organic results)",team

@@ -19,3 +19,5 @@ for e in engines:
     print(f"{e} | {n} | {men}/{n} | {first}/{n} | {types} | {mean:.1f} | {eqc}/{n} | {gb}/{n}")
 n = len(rows)
 print(f"all | {n} | {sum(int(r['lola_mentioned']) for r in rows)}/{n} | | | | {sum(int(r['partner_eqc_named']) for r in rows)}/{n} | {sum(1 for r in rows if 'Gearbooker' in r['providers_named'])}/{n}")
+g = [r for r in rows if r['engine'] == 'google_organic']
+print(f"google ads: on {sum(r['ads_present'] == '1' for r in g)}/{len(g)} pages; LOLA in ads: {sum('LOLA' in r['ads_named'] for r in g)}")
