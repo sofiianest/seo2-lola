@@ -1,6 +1,6 @@
 # Q2 agent brief
 
-SEO 2 group, RDMAI WS 2026/27. Version 1, 14 Dec 2026.
+SEO 2 group, RDMAI WS 2026/27. Version 2, 16 Dec 2026 (Agent B changed from Perplexity to Claude).
 
 **Q2:** Asked for gear near Vienna for set dates and budget, how often does an AI agent recommend a suitable public LOLA listing, and where does it get stuck?
 
@@ -11,7 +11,7 @@ This file is the brief we give the agent. It says which agent we use, the exact 
 | Setting | Value |
 |---|---|
 | Agent A | ChatGPT in agent mode (web browsing on). Use the product name shown on screen. |
-| Agent B | Perplexity Comet browser, assistant/agent mode. |
+| Agent B | Claude with web search on (Claude in Chrome for browsing steps). The LOLA connector must be off, so Claude finds LOLA only through the open web. |
 | Account | A team member's own account. No paid add-ons beyond what the account has. |
 | Memory | Off, or a fresh chat with no earlier history. One new chat per run. |
 | Custom instructions | None. |
@@ -78,7 +78,7 @@ For every pick, a second team member opens the link in a private window, logged 
 
 - Screenshots may show lender names. Crop or blur them before saving. Do not write names of private persons in any file.
 - Do not edit raw screenshots after the check; save the blurred copy as the file we keep.
-- No scripted access to Google, ChatGPT, Perplexity or LOLA. Every run is done by hand by a team member.
+- No scripted access to Google, ChatGPT, Claude or LOLA. Every run is done by hand by a team member.
 - One line in LOG.md per run day: date, agent, model version, tasks run, what was checked.
 
 ## 7. What we report

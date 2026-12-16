@@ -3,7 +3,7 @@ consent,consent,consent,"I take part voluntarily, my answers are anonymous, and 
 trade,background,user group,Which kind of equipment do you rent or lend most often?,trade,no,own
 rent_freq,background,usage,"How often do you rent equipment (photo, video, sound or lighting) from others?",freq,no,own
 first_source,search,search channel,"When you need to rent equipment in Vienna, where do you look first?",first_source,no,own
-ai_search_freq,search,usage,How often do you use an AI assistant such as ChatGPT or Perplexity to find products or services?,freq,no,own
+ai_search_freq,search,usage,How often do you use an AI assistant such as ChatGPT or Claude to find products or services?,freq,no,own
 ai_overview_read,search,position and attention,"When Google shows an AI summary at the top, I usually do not scroll further down.",likert7,no,"adapted from Ursu (2018), Marketing Science 37(4), doi:10.1287/mksc.2017.1072"
 trust_ai_answer,attitudes,trust in algorithmic advice,I would trust a rental recommendation from an AI assistant as much as one from a colleague.,likert7,no,"adapted from Castelo, Bos & Lehmann (2019), JMR 56(5), doi:10.1177/0022243719851788"
 verify_ai,attitudes,trust in algorithmic advice,I check the provider an AI assistant recommends before I rent from it.,likert7,yes,"adapted from Castelo, Bos & Lehmann (2019), JMR 56(5), doi:10.1177/0022243719851788"
